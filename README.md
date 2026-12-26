@@ -1,3 +1,5 @@
+> **Source-Available Portfolio (All Rights Reserved)** — Source code is publicly visible solely for technical portfolio review and authorship verification (milkydev.xyz / Inflexus.world). Copying, compiling for deployment, running on third-party servers, redistribution, and AI/LLM-assisted adaptation are prohibited. [Full terms](https://inflexus.world/abuse).
+
 <p align="center"><img src="assets/icon.png" width="128" height="128" alt="Eturlia Compat: Sable icon"></p>
 
 <h1 align="center">Eturlia Compat: Sable</h1>
@@ -6,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/milkycloud-dev/eturlia-compat-sable/actions/workflows/build.yml"><img src="https://github.com/milkycloud-dev/eturlia-compat-sable/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="https://github.com/milkycloud-dev/eturlia-compat-sable/releases/latest"><img src="https://img.shields.io/github/v/release/milkycloud-dev/eturlia-compat-sable" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-lightgrey" alt="License: proprietary"></a>
 </p>
 
@@ -38,10 +39,6 @@ On Folia every region of the world is ticked by its own thread, and world data m
 - An Eturlia core for the design to make sense; a normal NeoForge server has no regions to bridge
 - Java 21
 
-### Releases
-
-Every tag `v*` is built by GitHub Actions from this source and published in [Releases](../../releases). The build log of each release is public, so every jar can be traced to its commit. The release jar exists so the build stays verified; it is not meant for production use.
-
 ### Known limitations
 
 - Nothing is implemented, see Status.
@@ -50,7 +47,8 @@ Every tag `v*` is built by GitHub Actions from this source and published in [Rel
 
 ### License
 
-Proprietary, all rights reserved. Official release binaries may be run unmodified on servers you operate. Copying, modifying or redistributing the code or the binaries requires written permission. Full terms: [LICENSE](LICENSE). Earlier copies of this code inside eturlia-core were published under LGPL-2.1-or-later and stay under that license.
+View only. See [LICENSE](LICENSE) and [upstream notices](NOTICE-PATCHES.md).
+
 
 <a id="русский"></a>
 
@@ -78,10 +76,6 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 - Ядро Eturlia, иначе замысел не имеет смысла: на обычном сервере NeoForge нет регионов, которые нужно связывать
 - Java 21
 
-### Релизы
-
-Каждый тег `v*` собирается из этих исходников в GitHub Actions и публикуется в [Releases](../../releases). Лог сборки каждого релиза открыт, так что любой jar можно сверить с его коммитом. Jar релиза нужен, чтобы сборка оставалась проверенной; для работы на сервере он не предназначен.
-
 ### Известные ограничения
 
 - Ничего не реализовано, см. «Статус».
@@ -90,4 +84,4 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 
 ### Лицензия
 
-Проприетарная, все права защищены. Официальные сборки из релизов можно запускать без изменений на своих серверах. Копировать, изменять и распространять код или сборки можно только с письменного разрешения. Полный текст: [LICENSE](LICENSE). Прежние копии этого кода внутри eturlia-core выходили под LGPL-2.1-or-later и остаются под ней.
+Только для ознакомления. См. [условия](LICENSE) и [права авторов исходных компонентов](NOTICE-PATCHES.md).

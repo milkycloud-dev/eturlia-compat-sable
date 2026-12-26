@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package com.eturlia.compat.sable;
 
 import com.eturlia.compat.sable.handlers.CrossRegionSubLevelManager;
@@ -53,7 +59,10 @@ import org.slf4j.LoggerFactory;
  * @see VehicleAssemblyRegionHandler
  */
 @Mod(EturliaCompatSable.MOD_ID)
+@InflexusProprietary
 public class EturliaCompatSable {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_4957992c195009ff0e4fef33";
 
     /** Mod identifier used in {@code neoforge.mods.toml} and registration. */
     public static final String MOD_ID = "eturlia_compat_sable";
